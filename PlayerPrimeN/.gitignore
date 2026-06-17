@@ -1,0 +1,26 @@
+# Archivos de error y logs
+error_log
+*.log
+
+# Caché
+movies_cache.json
+*.cache
+
+# Archivos de configuración sensibles
+.env
+includes/dns/dns.json
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backups
+*.bak
+*.tmp
+*.swp
+*~
+
+# Dependencias (si se usa composer en el futuro)
+/vendor/
+node_modules/
